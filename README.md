@@ -6,18 +6,7 @@ A beginner-friendly step-by-step guide to install and run OpenDesign with OpenCo
 
 ## Goal
 
-Run the following command:
-
-```bash
-pnpm exec tools-dev run web
-```
-
-And see this output in your terminal:
-
-```
-Open Design dev server ready
-  Web: http://127.0.0.1:xxxxx
-```
+Run OpenDesign with Opencode without running into if CLI not detected issues :
 
 ---
 
